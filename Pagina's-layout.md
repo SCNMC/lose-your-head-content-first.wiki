@@ -1,1 +1,4 @@
-fggrgrg
+# Pagina Layout
+
+## Homepagina 
+## Detailpagine
