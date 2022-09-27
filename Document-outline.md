@@ -1,5 +1,10 @@
 # Document outline 
 
+- Title `H1`
+- Subtitle `H2` or `a`
+- Text `p`
+- Links `ul` + `li`
+
 ## Document outline Homepage 
 Hero section:
 - Title `H1`
