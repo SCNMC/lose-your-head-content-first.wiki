@@ -7,10 +7,10 @@
 
 
 ## Detailpage
-Title: Title
-Subtitle: Heading
-Image: Image
-Chapters: Group
+- Title: Title
+- Subtitle: Heading
+- Image: Image
+- Chapters: Group
 
 
 
